@@ -2,13 +2,13 @@
 # Regenerate from the repository root after changing ci.in:
 #   uv pip compile .github/requirements/ci.in --universal --python-version 3.12 --generate-hashes --no-header -o .github/requirements/ci.txt
 # [SEC] Every package is listed with its hashes, so CI installs with --require-hashes.
-boto3==1.43.91 \
-    --hash=sha256:5ff948cfac8bff72227930e0894a8542731e1998634d1ffd8a074c20a90af919 \
-    --hash=sha256:98643e500883bf6fcd13d04bb19da983bf97e5f1c600fc11470ce45437fa96b4
+boto3==1.45.10 \
+    --hash=sha256:03ee394fcb7d3afe7b3c77b4f107275f0794ec87ed0c238c1551b3dfcca330de \
+    --hash=sha256:0c9260b2338b9999ee5efcd6a5932198021f59e1981f6ea8b3c3fc62d6a5d5ce
     # via -r ci.in
-botocore==1.43.127 \
-    --hash=sha256:93bae360fb3a6f1b8e36593faa8bbbfa05b19866f7a37e9606a98f13394156f8 \
-    --hash=sha256:aa0e3188679a2164a2098a14ea9b59520520cb573aaee9999d852480691e134a
+botocore==1.45.11 \
+    --hash=sha256:1e685641174232f8602a3fef9154b9de1fed3c1068c0cae403449f836f46a2ea \
+    --hash=sha256:43607ae241b05d5e1b71898ab635a921b42a09bdd91f0406389d4395ed552475
     # via
     #   boto3
     #   s3transfer
